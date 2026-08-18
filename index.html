@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B1 · Past Continuous — Series & Unexpected Moments</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,400;1,700&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'DM Sans',sans-serif;background:#F5F0E8;color:#2C1A0E;line-height:1.7;min-height:100vh;}
+body::before{content:'';position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(ellipse 60% 40% at 10% 10%,rgba(196,98,42,0.07) 0%,transparent 55%),
+    radial-gradient(ellipse 50% 40% at 90% 80%,rgba(61,90,128,0.06) 0%,transparent 50%),
+    #F5F0E8;}
+
+
+/* ── HERO ── */
+.hero{min-height:440px;position:relative;overflow:hidden;display:flex;align-items:flex-end;
+  background:linear-gradient(160deg,#2C1A0E 0%,#3D5A80 55%,#2C1A0E 100%);
+  border-bottom:1px solid rgba(196,98,42,0.2);}
+.hero-glow{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 55% 80% at 75% 40%,rgba(212,136,58,0.18) 0%,transparent 60%);}
+.hero-inner{width:100%;max-width:880px;margin:0 auto;padding:5rem 1.5rem 2.5rem;position:relative;z-index:2;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;
+  font-size:10px;letter-spacing:0.2em;color:rgba(255,255,255,0.35);margin-bottom:20px;}
+.pause-dot{width:10px;height:10px;border-radius:50%;background:#E85D26;animation:blink 1.4s ease-in-out infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
+.ts{font-family:'Space Mono',monospace;font-size:11px;color:rgba(255,255,255,0.25);letter-spacing:0.1em;}
+.hero-title{font-family:'Fraunces',serif;font-size:clamp(2.2rem,5.5vw,3.8rem);font-weight:900;line-height:1.0;margin-bottom:12px;}
+.hero-title .l1{color:#fff;display:block;}
+.hero-title .l2{color:#D4883A;display:block;font-style:italic;}
+.hero-sub{font-size:15px;color:rgba(255,255,255,0.5);max-width:520px;line-height:1.7;margin-bottom:24px;}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.hc{padding:5px 14px;border-radius:100px;font-size:11px;font-weight:700;font-family:'Space Mono',monospace;border:1px solid rgba(61,90,128,0.3);color:#3D5A80;}
+.hc.blue{border-color:#3D5A80;color:#3D5A80;}
+.hc.amber{border-color:#D4883A;color:#D4883A;}
+
+/* ── NAV ── */
+nav{position:sticky;top:0;z-index:100;background:rgba(245,240,232,0.97);backdrop-filter:blur(14px);
+  border-bottom:2px solid #E2D5C8;display:flex;overflow-x:auto;padding:0 1.5rem;}
+.nb{padding:13px 14px;font-size:12px;font-weight:700;color:#8A7060;background:none;
+  border:none;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap;transition:all 0.15s;font-family:'DM Sans',sans-serif;}
+.nb:hover{color:#C4622A;}
+.nb.active{color:#C4622A;border-bottom-color:#C4622A;}
+
+/* ── LAYOUT ── */
+.page{max-width:820px;margin:0 auto;padding:2.5rem 1.5rem;}
+.sec{display:none;}.sec.active{display:block;}
+.sec-tag{display:inline-flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.15em;color:#8A7060;margin-bottom:8px;}
+.sec-tag::before{content:'';width:24px;height:1.5px;background:#C4622A;}
+.sec-title{font-family:'Fraunces',serif;font-size:1.9rem;font-weight:700;color:#2C1A0E;margin-bottom:6px;line-height:1.15;}
+.sec-lead{font-size:14px;color:#8A7060;margin-bottom:1.75rem;max-width:580px;}
+
+/* ── CARDS ── */
+.card{background:#FDFAF6;border:1px solid #E2D5C8;border-radius:14px;padding:1.25rem 1.5rem;margin-bottom:1rem;}
+.card-label{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.12em;color:#8A7060;margin-bottom:10px;text-transform:uppercase;}
+.card.blue{border-color:#B8C4D8;background:#E8EEF5;}
+.card.amber{border-color:#E8C4A0;background:#FDF3E7;}
+.card.dark{border-color:#D0C4B8;background:#F0EBE4;}
+
+/* ── TRANSLATION BUTTON ── */
+.trans-btn{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:100px;
+  font-size:11px;font-weight:700;border:1px solid rgba(212,136,58,0.4);color:#D4883A;
+  background:rgba(212,136,58,0.08);cursor:pointer;transition:all 0.15s;font-family:'Space Mono',monospace;margin-top:8px;}
+.trans-btn:hover{background:rgba(212,136,58,0.18);}
+.trans-text{display:none;font-size:13px;color:rgba(255,255,255,0.55);font-style:italic;margin-top:6px;padding:8px 12px;background:rgba(212,136,58,0.06);border-radius:8px;border-left:2px solid rgba(212,136,58,0.4);}
+.trans-text.show{display:block;}
+
+/* ── GRAMMAR ── */
+.rule{border-left:3px solid #3D5A80;background:#E8EEF5;border-radius:0 10px 10px 0;padding:1rem 1.25rem;margin:1rem 0;}
+.rule h4{font-family:'Fraunces',serif;font-size:1.05rem;color:#3D5A80;margin-bottom:8px;}
+.rule p,.rule li{font-size:14px;color:#4A3728;line-height:1.85;}
+.rule ul{padding-left:1.1rem;}
+.rule.amber{border-left-color:#D4883A;background:#FDF3E7;}
+.rule.amber h4{color:#D4883A;}
+.rule.green{border-left-color:#4A7A62;background:#EBF2EE;}
+.rule.green h4{color:#4A7A62;}
+.rule.purple{border-left-color:#6B5B8A;background:#F0EBF7;}
+.rule.purple h4{color:#6B5B8A;}
+
+.gtable{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;}
+.gtable th{background:#3D5A80;color:#fff;padding:8px 12px;text-align:left;font-size:11px;font-family:'Space Mono',monospace;letter-spacing:0.08em;border:1px solid #B8C4D8;}
+.gtable td{padding:8px 12px;border:1px solid #E2D5C8;color:#4A3728;}
+.gtable tr:hover td{background:#E8EEF5;}
+.gtable .v{color:#3D5A80;font-weight:700;font-family:'Space Mono',monospace;}
+.eg{background:#fff;border:1px solid #E2D5C8;border-radius:8px;padding:10px 14px;margin:6px 0;font-size:14px;}
+.eg .w{color:#E07070;text-decoration:line-through;}
+.eg .r{color:#5EBF82;font-weight:700;}
+
+/* ── VOCAB SECTION ── */
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;}
+.vocab-card{background:#fff;border:1.5px solid #E2D5C8;border-radius:10px;padding:12px 14px;cursor:pointer;transition:all 0.2s;}
+.vocab-card:hover{border-color:#4A8FE8;transform:translateY(-2px);}
+.vocab-card.flipped{background:#E8EEF5;border-color:#3D5A80;}
+.vc-word{font-family:'Space Mono',monospace;font-size:13px;font-weight:700;color:#2C1A0E;}
+.vc-level{font-size:10px;font-weight:700;font-family:'Space Mono',monospace;letter-spacing:0.1em;opacity:0.6;margin-top:2px;}
+.vc-back{display:none;}
+.vocab-card.flipped .vc-word,.vocab-card.flipped .vc-level{display:none;}
+.vocab-card.flipped .vc-back{display:block;}
+.vc-translation{font-size:13px;color:#7ABCFF;font-weight:700;margin-bottom:3px;}
+.vc-example{font-size:12px;color:#8A7060;font-style:italic;line-height:1.5;}
+
+/* ── SCENE CARDS ── */
+.scene-card{border-radius:12px;overflow:hidden;margin-bottom:1rem;border:1px solid rgba(255,255,255,0.09);}
+.scene-head{padding:12px 18px;display:flex;align-items:center;gap:12px;}
+.scene-emoji{font-size:22px;}
+.scene-show{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:0.15em;color:rgba(255,255,255,0.7);}
+.scene-title-text{font-family:'Fraunces',serif;font-size:1rem;color:#fff;font-style:italic;margin-top:2px;}
+.scene-body{padding:1.25rem 1.5rem;background:#FDFAF6;}
+.scene-text{font-size:14px;color:#4A3728;line-height:2.2;}
+.hl-pc{background:rgba(74,143,232,0.25);border-radius:4px;padding:1px 5px;color:#7ABCFF;font-weight:700;}
+.hl-ps{background:rgba(212,136,58,0.22);border-radius:4px;padding:1px 5px;color:#F0A855;font-weight:700;}
+.hl-conn{background:rgba(94,191,130,0.2);border-radius:4px;padding:1px 5px;color:#5EBF82;font-weight:700;}
+.scene-qs{margin-top:14px;display:flex;flex-direction:column;gap:6px;}
+.scene-q{font-size:13px;color:#8A7060;padding:8px 13px;background:#F5F0E8;border-radius:7px;border:1px solid #E2D5C8;cursor:pointer;transition:all 0.15s;}
+.scene-q:hover{border-color:#C4622A;color:#C4622A;}
+.scene-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px solid #E2D5C8;}
+.leg{font-size:12px;font-weight:600;display:flex;align-items:center;gap:5px;color:#8A7060;}
+.leg-dot{width:12px;height:12px;border-radius:3px;}
+
+/* ── CHUNKS ── */
+.chunk-block{margin-bottom:1rem;}
+.chunk-row{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid rgba(196,98,42,0.2);}
+.chunk-row:last-child{border-bottom:none;}
+.chunk-left{flex:1;}
+.chunk-en{font-size:14px;font-weight:700;color:#2C1A0E;margin-bottom:2px;}
+.chunk-pt-toggle{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:rgba(212,136,58,0.7);cursor:pointer;font-family:'Space Mono',monospace;border:none;background:none;padding:0;margin-top:3px;}
+.chunk-pt-toggle:hover{color:#D4883A;}
+.chunk-pt-text{display:none;font-size:13px;color:#8A7060;font-style:italic;margin-top:4px;}
+.chunk-pt-text.show{display:block;}
+.chunk-badge{padding:3px 10px;border-radius:100px;font-size:10px;font-weight:700;font-family:'Space Mono',monospace;flex-shrink:0;margin-top:2px;}
+.cb-bg{background:rgba(74,143,232,0.18);color:#4A8FE8;}
+.cb-ev{background:rgba(212,136,58,0.18);color:#D4883A;}
+.cb-re{background:rgba(94,191,130,0.15);color:#5EBF82;}
+.cb-dr{background:rgba(180,80,160,0.18);color:#D4A0E8;}
+
+/* ── SLANGS ── */
+.slang-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;}
+.slang-card{border-radius:10px;padding:14px;border:1.5px solid;}
+.slang-word{font-family:'Space Mono',monospace;font-size:13px;font-weight:700;margin-bottom:3px;}
+.slang-level{font-size:10px;font-weight:700;font-family:'Space Mono',monospace;letter-spacing:0.1em;opacity:0.65;margin-bottom:8px;}
+.slang-ex{font-size:13px;font-style:italic;border-left:2px solid;padding-left:8px;color:rgba(255,255,255,0.8);line-height:1.55;}
+.slang-tr-btn{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;cursor:pointer;font-family:'Space Mono',monospace;border:none;background:none;margin-top:8px;opacity:0.6;}
+.slang-tr-btn:hover{opacity:1;}
+.slang-tr-text{display:none;font-size:12px;color:rgba(255,255,255,0.5);font-style:italic;margin-top:5px;}
+.slang-tr-text.show{display:block;}
+
+/* ── MC ── */
+.mc-block{margin-bottom:1.5rem;}
+.mc-q{font-size:14px;font-weight:600;color:#2C1A0E;margin-bottom:10px;line-height:1.55;}
+.q-num{display:inline-block;background:#C4622A;color:#fff;border-radius:6px;padding:2px 9px;font-size:11px;font-weight:800;margin-right:6px;font-family:'Space Mono',monospace;}
+.opts{display:flex;flex-direction:column;gap:7px;}
+.opt{padding:10px 14px;border:1.5px solid #E2D5C8;border-radius:9px;font-size:14px;cursor:pointer;background:#fff;text-align:left;font-family:'DM Sans',sans-serif;transition:all 0.15s;color:#4A3728;}
+.opt:hover:not(:disabled){border-color:#C4622A;background:#F5EBE4;color:#C4622A;}
+.opt.correct{background:rgba(74,158,106,0.18);border-color:#4A9E6A;color:#5EBF82;font-weight:600;}
+.opt.wrong{background:rgba(184,64,64,0.15);border-color:#B84040;color:#E07070;}
+.mc-fb{margin-top:6px;font-size:13px;font-weight:600;padding:8px 12px;border-radius:8px;display:none;}
+.mc-fb.show{display:block;}
+.mc-fb.ok{background:rgba(74,158,106,0.18);color:#5EBF82;}
+.mc-fb.no{background:rgba(184,64,64,0.15);color:#E07070;}
+.score-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #E2D5C8;border-radius:100px;padding:6px 16px;font-size:13px;font-weight:700;color:#4A3728;margin-bottom:1.5rem;}
+.score-n{font-size:20px;font-weight:900;color:#C4622A;font-family:'Space Mono',monospace;}
+
+/* ── FILL ── */
+.fill-sentence{font-size:15px;line-height:2.9;margin-bottom:8px;color:#4A3728;}
+.fi{border:none;border-bottom:2px solid #3D5A80;outline:none;font-size:14px;font-weight:700;color:#3D5A80;padding:2px 6px;min-width:110px;background:#E8EEF5;border-radius:4px 4px 0 0;font-family:'DM Sans',sans-serif;}
+.fi.ok{background:rgba(74,158,106,0.18);border-color:#4A9E6A;color:#5EBF82;}
+.fi.no{background:rgba(184,64,64,0.15);border-color:#B84040;color:#E07070;}
+
+/* ── WORD ORDER ── */
+.wo-block{margin-bottom:1.75rem;}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;}
+.tile{padding:7px 14px;background:#E8EEF5;border:1.5px solid #B8C4D8;border-radius:100px;font-size:13px;font-weight:700;color:#3D5A80;cursor:pointer;transition:all 0.15s;user-select:none;font-family:'Space Mono',monospace;}
+.tile:hover{background:#3D5A80;color:#fff;}
+.tile.used{opacity:0.22;pointer-events:none;}
+.answer-zone{min-height:48px;border:2px dashed #D0C4B8;border-radius:10px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#F5F0E8;}
+.placed{padding:7px 14px;background:#FDF3E7;color:#A06020;border-radius:100px;font-size:13px;font-weight:700;cursor:pointer;font-family:'Space Mono',monospace;transition:all 0.15s;}
+.placed:hover{background:#D4883A;color:#fff;}
+.wo-fb{font-size:13px;margin-top:8px;padding:8px 12px;border-radius:8px;display:none;font-weight:600;}
+.wo-fb.show{display:block;}
+.wo-fb.ok{background:rgba(74,158,106,0.18);color:#5EBF82;}
+.wo-fb.no{background:rgba(184,64,64,0.15);color:#E07070;}
+.wo-hint{font-family:'Fraunces',serif;font-size:14px;font-style:italic;color:#8A7060;margin-bottom:8px;}
+
+/* ── REAL TALK ── */
+.rt-box{background:#FDFAF6;border:1px solid #E2D5C8;border-radius:14px;padding:1.5rem 1.75rem;margin-bottom:1rem;}
+.rt-box.blue{border-color:#B8C4D8;background:#E8EEF5;}
+.rt-label{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.15em;color:#D4883A;margin-bottom:10px;}
+.rt-q{font-family:'Fraunces',serif;font-size:1.2rem;font-style:italic;color:#2C1A0E;margin-bottom:12px;line-height:1.35;}
+.rt-model{background:#FDF3E7;border-left:3px solid #D4883A;border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;color:#4A3728;line-height:1.75;margin-bottom:12px;}
+.rt-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.rt-chip{padding:5px 13px;border-radius:100px;font-size:11px;font-weight:700;border:1px solid #D0C4B8;color:#8A7060;}
+
+/* ── TRAILER ── */
+.trailer-section{margin-bottom:1.5rem;}
+.trailer-label{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.15em;color:rgba(255,255,255,0.35);margin-bottom:8px;text-transform:uppercase;}
+.trailer-title{font-family:'Fraunces',serif;font-size:1rem;color:#fff;font-style:italic;margin-bottom:4px;}
+.trailer-desc{font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:12px;line-height:1.6;}
+.embed-wrap{position:relative;padding-bottom:56.25%;border-radius:12px;overflow:hidden;border:1px solid #E2D5C8;}
+.embed-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;}
+
+/* ── ROLE PLAY ── */
+.rp-card{background:#FDFAF6;border:1.5px solid #E2D5C8;border-radius:14px;overflow:hidden;margin-bottom:12px;}
+.rp-head{padding:12px 18px;display:flex;align-items:center;gap:12px;}
+.rp-title{font-family:'Fraunces',serif;font-size:1rem;color:#fff;font-style:italic;}
+.rp-level{font-size:10px;color:rgba(255,255,255,0.35);font-family:'Space Mono',monospace;margin-top:2px;}
+.rp-body{padding:14px 18px;}
+.rp-cols{display:flex;gap:14px;flex-wrap:wrap;}
+.rp-col{flex:1;min-width:180px;}
+.rp-col-label{font-family:'Space Mono',monospace;font-size:10px;color:rgba(255,255,255,0.6);margin-bottom:6px;}
+.rp-col p{font-size:13px;color:rgba(255,255,255,0.85);line-height:1.7;}
+.rp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+.tag-b{background:rgba(74,143,232,0.18);color:#4A8FE8;padding:4px 12px;border-radius:100px;font-size:11px;font-weight:700;}
+.tag-a{background:rgba(212,136,58,0.18);color:#D4883A;padding:4px 12px;border-radius:100px;font-size:11px;font-weight:700;}
+.tag-g{background:rgba(94,191,130,0.15);color:#5EBF82;padding:4px 12px;border-radius:100px;font-size:11px;font-weight:700;}
+
+/* ── EMBED ── */
+.embed-wrap{position:relative;padding-bottom:56.25%;border-radius:12px;overflow:hidden;border:1px solid #E2D5C8;}
+.embed-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;}
+
+/* ── MUSIC ── */
+.music-card{background:#FDFAF6;border:1px solid #E2D5C8;border-radius:14px;overflow:hidden;display:flex;margin-bottom:1rem;}
+.music-art{background:#E8EEF5;width:100px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:36px;}
+.music-info{padding:14px 18px;flex:1;}
+.music-song{font-family:'Fraunces',serif;font-size:1.15rem;color:#2C1A0E;font-style:italic;margin-bottom:2px;}
+.music-artist{font-size:12px;color:#8A7060;margin-bottom:10px;}
+.music-link{display:inline-flex;align-items:center;gap:6px;background:#C4622A;color:#fff;text-decoration:none;padding:7px 16px;border-radius:100px;font-size:12px;font-weight:700;transition:all 0.15s;}
+.music-link:hover{background:#A04020;}
+
+/* ── STUDY PLAN ── */
+.sp-day{background:#FDFAF6;border:1px solid #E2D5C8;border-radius:12px;overflow:hidden;margin-bottom:10px;}
+.sp-head{display:flex;align-items:center;gap:14px;padding:12px 18px;background:#E8EEF5;border-bottom:1px solid #B8C4D8;cursor:pointer;user-select:none;}
+.sp-day-num{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#4A8FE8;min-width:44px;}
+.sp-day-title{font-size:14px;font-weight:700;color:#2C1A0E;}
+.sp-day-sub{font-size:12px;color:#8A7060;margin-top:1px;}
+.sp-chevron{margin-left:auto;color:#4A8FE8;font-size:14px;transition:transform 0.2s;}
+.sp-chevron.open{transform:rotate(45deg);}
+.sp-body{padding:14px 18px;display:none;}
+.sp-body.open{display:block;}
+.sp-item{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid rgba(196,98,42,0.2);}
+.sp-item:last-child{border-bottom:none;}
+.sp-icon{font-size:16px;flex-shrink:0;margin-top:1px;}
+.sp-text{font-size:13.5px;color:#4A3728;line-height:1.6;flex:1;}
+.sp-text strong{color:#2C1A0E;}
+.sp-tip{font-size:12px;color:#8A7060;font-style:italic;margin-top:4px;}
+.murphy-badge{display:inline-flex;align-items:center;gap:5px;background:#E8EEF5;border:1px solid #B8C4D8;border-radius:6px;padding:3px 10px;font-size:11px;font-weight:700;color:#3D5A80;font-family:'Space Mono',monospace;margin-top:6px;}
+
+/* ── TRACKER & MISC ── */
+.tracker-btn{padding:7px 14px;border-radius:100px;font-size:11px;font-weight:700;border:1.5px solid #E2D5C8;background:#fff;color:#8A7060;cursor:pointer;transition:all 0.15s;font-family:'Space Mono',monospace;}
+.tracker-btn.on{background:#C4622A;color:#fff;border-color:#C4622A;}
+.btn{padding:9px 22px;border-radius:100px;font-size:13px;font-weight:700;cursor:pointer;border:none;transition:all 0.18s;font-family:'DM Sans',sans-serif;}
+.btn-blue{background:#C4622A;color:#fff;}
+.btn-blue:hover{background:#A04020;transform:translateY(-1px);}
+.btn-ghost{background:transparent;border:1.5px solid #E2D5C8;color:#8A7060;}
+.btn-ghost:hover{border-color:#C4622A;color:#C4622A;}
+.divider{height:1px;background:#E2D5C8;margin:1.75rem 0;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media(max-width:540px){.two-col{grid-template-columns:1fr;}}
+.hint-strip{background:#FDF3E7;border:1px solid #E8C4A0;border-radius:8px;padding:9px 14px;font-size:13px;color:#4A3728;margin:10px 0;}
+.hint-strip strong{color:#D4883A;}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="pause-dot"></span>
+      <span>B1 · BLOCK 08</span>
+      <span class="ts" id="ts-display">⏸ 00:00:00</span>
+    </div>
+    <div class="hero-title">
+      <span class="l1">Past Continuous —</span>
+      <span class="l2">Series & Unexpected Moments</span>
+    </div>
+    <div class="hero-sub">That scene that changed everything. The moment the story shifted. Today you learn to build the background and deliver the twist — like a screenwriter.</div>
+    <div class="hero-chips">
+      <span class="hc blue">was/were + -ing</span>
+      <span class="hc">when & while</span>
+      <span class="hc amber">Stranger Things · Bridgerton</span>
+      <span class="hc">PS × PC contrast</span>
+      <span class="hc blue">Clocks · Coldplay</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <button class="nb active" onclick="show('warmup',this)">01 · Warm-up</button>
+  <button class="nb" onclick="show('grammar',this)">02 · Grammar</button>
+  <button class="nb" onclick="show('vocab',this)">03 · Vocab</button>
+  <button class="nb" onclick="show('scenes',this)">04 · Scenes</button>
+  <button class="nb" onclick="show('chunks',this)">05 · Chunks</button>
+  <button class="nb" onclick="show('slangs',this)">06 · Slangs</button>
+  <button class="nb" onclick="show('exercises',this)">07 · Exercises</button>
+  <button class="nb" onclick="show('realtalk',this)">08 · Real Talk</button>
+  <button class="nb" onclick="show('roleplay',this)">09 · Role Play</button>
+  <button class="nb" onclick="show('music',this)">10 · Music</button>
+  <button class="nb" onclick="show('trailers',this)">11 · Trailers</button>
+  <button class="nb" onclick="show('studyplan',this)">12 · Study Plan</button>
+</nav>
+
+<!-- ═══ 01 · WARM-UP ═══ -->
+<div id="warmup" class="sec active">
+<div class="page">
+  <div class="sec-tag">SECTION 01</div>
+  <div class="sec-title">Warm-up 🔥</div>
+  <p class="sec-lead">Think about a scene you'll never forget. Answer fast — in English!</p>
+
+  <div class="card">
+    <div class="card-label">Quick fire — answer out loud!</div>
+    <ul style="list-style:none;font-size:15px;color:rgba(255,255,255,0.82);line-height:2.7;">
+      <li>📺 What were you doing when you first watched Stranger Things or Bridgerton?</li>
+      <li>😮 Think of a scene that shocked you — what was happening right before the twist?</li>
+      <li>🎬 Describe your favourite character in the middle of their most intense moment.</li>
+      <li>💬 Have you ever been doing something completely normal when something unexpected happened?</li>
+      <li>🔁 If you could replay one scene from any series, which would it be — and why?</li>
+    </ul>
+  </div>
+
+  <div class="card blue">
+    <div class="card-label">Notice — you already feel the difference!</div>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px;">
+      <div style="background:rgba(74,143,232,0.1);border-radius:9px;padding:10px 14px;border-left:3px solid #4A8FE8;">
+        <div style="font-size:14px;color:#7ABCFF;font-weight:700;">"She <u>was arguing</u> with him."</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.55);margin-top:3px;">→ ongoing background — it was already happening.</div>
+      </div>
+      <div style="background:rgba(212,136,58,0.1);border-radius:9px;padding:10px 14px;border-left:3px solid #D4883A;">
+        <div style="font-size:14px;color:#F0A855;font-weight:700;">"A bee <u>stung</u> her."</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.55);margin-top:3px;">→ sudden complete event — it happened and was done.</div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-top:12px;">Today you learn to combine both — the background and the event — into one powerful sentence.</p>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 02 · GRAMMAR ═══ -->
+<div id="grammar" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 02</div>
+  <div class="sec-title">Grammar 📐</div>
+  <p class="sec-lead">Two tenses, one story. Murphy: Units 13 & 14.</p>
+
+  <div class="rule">
+    <h4>Past Continuous — the background scene</h4>
+    <p>An action already in progress at a specific past moment. It paints the picture <em>behind</em> the main event.</p>
+    <ul style="margin-top:10px;">
+      <li>Form: <strong style="color:#7ABCFF;">was / were + verb-ing</strong></li>
+      <li>I / he / she / it → <strong style="color:#7ABCFF;">was</strong> &nbsp;·&nbsp; you / we / they → <strong style="color:#7ABCFF;">were</strong></li>
+    </ul>
+  </div>
+
+  <table class="gtable">
+    <thead><tr><th>Subject</th><th>Form</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>I / He / She / It</td><td class="v">was + -ing</td><td>"Anthony <strong style="color:#7ABCFF;">was arguing</strong> with Kate."</td></tr>
+      <tr><td>You / We / They</td><td class="v">were + -ing</td><td>"They <strong style="color:#7ABCFF;">were standing</strong> in the rain."</td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-col" style="margin-top:1rem;">
+    <div class="eg"><span class="w">He was argue with her.</span><br><span class="r">He was arguing with her. ✓</span></div>
+    <div class="eg"><span class="w">They was running away.</span><br><span class="r">They were running away. ✓</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="rule amber">
+    <h4>When & While — connecting background + event</h4>
+    <p>This is the structure that makes your story come alive:</p>
+    <ul style="margin-top:10px;">
+      <li><strong style="color:#F0A855;">when + Past Simple</strong> → the sudden interrupting event:<br><em>"She got stung <strong>when</strong> they were arguing."</em></li>
+      <li><strong style="color:#F0A855;">while + Past Continuous</strong> → the ongoing background:<br><em>"<strong>While</strong> they were arguing, she suddenly got stung."</em></li>
+    </ul>
+  </div>
+
+  <div class="card" style="overflow-x:auto;">
+    <div class="card-label">Timeline — how the tenses connect</div>
+    <div style="display:flex;align-items:center;padding:16px 0;min-width:420px;gap:0;">
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+        <div style="font-size:11px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);margin-bottom:6px;">BACKGROUND</div>
+        <div style="width:100%;height:6px;background:linear-gradient(90deg,rgba(74,143,232,0.2),rgba(74,143,232,0.5));border-radius:3px 0 0 3px;"></div>
+        <div style="font-size:12px;color:#7ABCFF;margin-top:8px;">was arguing ···</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:2px;">Past Continuous</div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;padding:0 10px;">
+        <div style="font-size:10px;font-family:'Space Mono',monospace;color:#D4883A;margin-bottom:4px;">WHEN ↓</div>
+        <div style="width:16px;height:16px;border-radius:50%;background:#D4883A;box-shadow:0 0 12px rgba(212,136,58,0.6);"></div>
+        <div style="font-size:12px;color:#F0A855;margin-top:8px;text-align:center;max-width:80px;line-height:1.3;">got stung!</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:2px;">Past Simple</div>
+      </div>
+      <div style="flex:0.4;height:6px;background:rgba(255,255,255,0.06);border-radius:0 3px 3px 0;"></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="rule green">
+    <h4>Past Simple × Past Continuous — what's the difference?</h4>
+    <ul>
+      <li><strong style="color:#5EBF82;">Past Simple</strong> → completed action: <em>"He realised he loved her."</em></li>
+      <li><strong style="color:#5EBF82;">Past Continuous</strong> → in progress, background: <em>"He was looking at her."</em></li>
+      <li>Together: <em>"He was looking at her when he suddenly <strong>realised</strong> the truth."</em></li>
+    </ul>
+  </div>
+
+  <div class="card dark">
+    <div class="card-label">Common mistakes — watch out!</div>
+    <div class="eg"><span class="w">She was getting stung by a bee.</span><br><span class="r">She got stung by a bee. ✓ — quick complete event = Past Simple</span></div>
+    <div class="eg"><span class="w">While she argued, he saw her.</span><br><span class="r">While she was arguing, he saw her. ✓ — background needs -ing</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="rule purple">
+    <h4>Grammar extra — Backshift in the past</h4>
+    <p>When reporting thoughts or feelings in the past, tenses shift back:</p>
+    <ul style="margin-top:8px;">
+      <li>"I <strong>love</strong> her" → He realised he <strong style="color:#C4A8FF;">loved</strong> her.</li>
+      <li>"She <strong>is</strong> brave" → He knew she <strong style="color:#C4A8FF;">was</strong> brave.</li>
+    </ul>
+    <p style="margin-top:8px;font-style:italic;color:rgba(255,255,255,0.4);font-size:13px;">Murphy: Unit 47 — we revisit this in Block 11 (Reported Speech).</p>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 03 · VOCAB ═══ -->
+<div id="vocab" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 03</div>
+  <div class="sec-title">Key Vocabulary 🔑</div>
+  <p class="sec-lead">Words and phrases you need to talk about series, scenes and unexpected moments. Click each card to see the translation and an example.</p>
+
+  <div class="card blue" style="margin-bottom:1.5rem;">
+    <div class="card-label">How to use these cards</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.75);">Click a card to flip it and see the Portuguese translation + a context example. Try to say the word in a sentence before flipping!</p>
+  </div>
+
+  <div class="vocab-grid" id="vocab-grid"></div>
+</div>
+</div>
+
+<!-- ═══ 04 · SCENES ═══ -->
+<div id="scenes" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 04</div>
+  <div class="sec-title">Scene Analysis 🎬</div>
+  <p class="sec-lead">Three iconic scenes — read, observe the tenses and answer in English. <span class="hl-pc">Blue</span> = Past Continuous · <span class="hl-ps">Amber</span> = Past Simple · <span class="hl-conn">Green</span> = when/while</p>
+
+  <!-- BRIDGERTON -->
+  <div class="scene-card">
+    <div class="scene-head" style="background:rgba(180,30,30,0.25);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🕷️</span>
+      <div>
+        <div class="scene-show">BRIDGERTON · SEASON 2</div>
+        <div class="scene-title-text">The bee scene — the moment Anthony knew.</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <p class="scene-text">
+        Anthony and Kate <span class="hl-pc">were arguing</span> passionately in the garden.
+        The tension between them <span class="hl-pc">was building</span> for weeks — everyone could see it.
+        <span class="hl-conn">While</span> they <span class="hl-pc">were fighting</span>, a bee <span class="hl-ps">stung</span> her.
+        Anthony <span class="hl-ps">froze</span>. <span class="hl-conn">In that moment</span>, <span class="hl-conn">when</span> he <span class="hl-ps">saw</span> her face,
+        something inside him <span class="hl-ps">shifted</span>.
+        He <span class="hl-ps">realised</span> he <span class="hl-pc">was falling</span> in love.
+        He <span class="hl-pc">wasn't expecting</span> that. Nobody <span class="hl-pc">was</span>.
+      </p>
+      <div class="scene-legend">
+        <span class="leg"><span class="leg-dot" style="background:rgba(74,143,232,0.7)"></span>Past Continuous</span>
+        <span class="leg"><span class="leg-dot" style="background:rgba(212,136,58,0.7)"></span>Past Simple</span>
+        <span class="leg"><span class="leg-dot" style="background:rgba(94,191,130,0.6)"></span>when / while</span>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#D4A0E8'">📌 What were Anthony and Kate doing before the bee sting?</div>
+        <div class="scene-q" onclick="this.style.color='#D4A0E8'">📌 What happened while they were fighting?</div>
+        <div class="scene-q" onclick="this.style.color='#D4A0E8'">📌 What did Anthony realise in that moment?</div>
+        <div class="scene-q" onclick="this.style.color='#D4A0E8'">🌶 Retell this scene in your own words — use when and while.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRANGER THINGS -->
+  <div class="scene-card">
+    <div class="scene-head" style="background:rgba(30,100,40,0.3);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🔦</span>
+      <div>
+        <div class="scene-show">STRANGER THINGS · SEASON 1</div>
+        <div class="scene-title-text">The night Will disappeared — the lights knew first.</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <p class="scene-text">
+        <span class="hl-conn">While</span> his friends <span class="hl-pc">were sleeping</span> safely at home,
+        Will <span class="hl-pc">was riding</span> his bike through the dark forest alone.
+        He <span class="hl-pc">wasn't thinking</span> about danger — he <span class="hl-pc">was just trying</span> to get home.
+        <span class="hl-conn">When</span> the lights <span class="hl-ps">flickered</span>, he <span class="hl-ps">stopped</span>.
+        Something <span class="hl-ps">appeared</span> in the shadows.
+        Will <span class="hl-ps">dropped</span> his bike and <span class="hl-ps">ran</span>.
+        The Upside Down <span class="hl-ps">took</span> him before he could escape.
+      </p>
+      <div class="scene-legend">
+        <span class="leg"><span class="leg-dot" style="background:rgba(74,143,232,0.7)"></span>Past Continuous</span>
+        <span class="leg"><span class="leg-dot" style="background:rgba(212,136,58,0.7)"></span>Past Simple</span>
+        <span class="leg"><span class="leg-dot" style="background:rgba(94,191,130,0.6)"></span>when / while</span>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">📌 What was Will doing when it happened?</div>
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">📌 What were his friends doing at the same time?</div>
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">📌 What happened when the lights flickered?</div>
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">🌶 Imagine you are Will. Describe what you were thinking.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YOUR STORY -->
+  <div class="scene-card">
+    <div class="scene-head" style="background:rgba(74,143,232,0.15);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">💭</span>
+      <div>
+        <div class="scene-show">YOUR STORY</div>
+        <div class="scene-title-text">A moment you didn't see coming.</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <p style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:14px;line-height:1.7;">Think of a real moment from your life — something unexpected. Use the structure below to tell it!</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="background:rgba(255,255,255,0.03);border-radius:9px;padding:11px 14px;border:1px solid rgba(74,143,232,0.2);">
+          <div style="font-size:10px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);margin-bottom:5px;">BACKGROUND — what was happening</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.7);">I <span style="color:#7ABCFF;">was</span> _______ <span style="color:#7ABCFF;">ing</span> when…</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border-radius:9px;padding:11px 14px;border:1px solid rgba(212,136,58,0.2);">
+          <div style="font-size:10px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);margin-bottom:5px;">THE EVENT — what happened suddenly</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.7);">…suddenly _______ happened.</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border-radius:9px;padding:11px 14px;border:1px solid rgba(94,191,130,0.2);">
+          <div style="font-size:10px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);margin-bottom:5px;">REACTION — how you felt / what you did</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.7);">I wasn't expecting it. I _______.</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border-radius:9px;padding:11px 14px;border:1px solid rgba(255,255,255,0.08);">
+          <div style="font-size:10px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);margin-bottom:5px;">CLOSE — how it ended</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.7);">In the end, _______. It was one of those moments.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 05 · CHUNKS ═══ -->
+<div id="chunks" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 05</div>
+  <div class="sec-title">Chunks 💬</div>
+  <p class="sec-lead">Ready-made phrases to build scenes, narrate twists and react naturally. Learn each one as a complete unit. Click the 🇧🇷 button to see the translation.</p>
+
+  <div class="card">
+    <div class="card-label">Setting the scene — building the background</div>
+    <div id="chunks-scene"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Narrating the twist — the moment everything changed</div>
+    <div id="chunks-twist"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Reactions — how to respond when someone tells you a story</div>
+    <div id="chunks-react"></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 06 · SLANGS ═══ -->
+<div id="slangs" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 06</div>
+  <div class="sec-title">Slangs & Real English 😎</div>
+  <p class="sec-lead">Expressions people actually use when talking about series, shock moments and unexpected stories. B1 level — natural and useful. Click 🇧🇷 for the translation.</p>
+
+  <div class="slang-grid" id="slang-grid"></div>
+
+  <div class="card" style="margin-top:1.5rem;">
+    <div class="card-label">Practice — use 3 of these in sentences about a scene you love</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.7);margin-bottom:10px;">Pick 3 expressions and build sentences about Bridgerton, Stranger Things or a real moment. Say them out loud!</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span class="tag-b">I didn't see it coming, but…</span>
+      <span class="tag-a">That scene hit different because…</span>
+      <span class="tag-g">I was on the edge of my seat when…</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 07 · EXERCISES ═══ -->
+<div id="exercises" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 07</div>
+  <div class="sec-title">Exercises ✏️</div>
+  <p class="sec-lead">Three parts — from structured to creative.</p>
+
+  <h3 style="font-family:'Fraunces',serif;font-size:1.2rem;color:#fff;margin-bottom:1rem;">1 · Past Simple or Past Continuous?</h3>
+  <div class="score-pill">Score: <span class="score-n" id="score">0</span> / <span id="total">0</span></div>
+  <div id="mc-container"></div>
+
+  <div class="divider"></div>
+
+  <h3 style="font-family:'Fraunces',serif;font-size:1.2rem;color:#fff;margin-bottom:1rem;">2 · Fill in — choose the right form</h3>
+  <div class="card">
+    <div class="card-label">Background or event? Think before you write.</div>
+    <div class="hint-strip"><strong>Tip:</strong> background action in progress = Past Continuous · sudden complete event = Past Simple</div>
+    <div id="fill-container" style="margin-top:1rem;"></div>
+    <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+      <button class="btn btn-blue" onclick="checkFill()">Check answers</button>
+      <button class="btn btn-ghost" onclick="resetFill()">Reset</button>
+    </div>
+    <div id="fill-result" style="margin-top:10px;font-weight:700;font-size:14px;"></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3 style="font-family:'Fraunces',serif;font-size:1.2rem;color:#fff;margin-bottom:1rem;">3 · Word order</h3>
+  <div id="wo-container"></div>
+</div>
+</div>
+
+<!-- ═══ 08 · REAL TALK ═══ -->
+<div id="realtalk" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 08</div>
+  <div class="sec-title">Real Talk 🎯</div>
+  <p class="sec-lead">Conversation first. Keep going, don't stop — use the chunks, the slangs, and make it dramatic!</p>
+
+  <div class="rt-box blue">
+    <div class="rt-label">REAL TALK 01 · SERIES</div>
+    <div class="rt-q">"Think of a scene from a series you love — what was happening when everything changed?"</div>
+    <div class="rt-model">
+      <strong style="color:#D4883A;">Model:</strong> "In Bridgerton, Anthony was arguing with Kate when she got stung by a bee. While they were fighting, he realised he was in love with her. I wasn't expecting that scene at all — I literally stopped breathing. That's the moment that got me completely hooked."
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">…was …-ing when…</span>
+      <span class="rt-chip">While they were…</span>
+      <span class="rt-chip">I wasn't expecting…</span>
+      <span class="rt-chip">That's the moment that…</span>
+    </div>
+  </div>
+
+  <div class="rt-box blue">
+    <div class="rt-label">REAL TALK 02 · YOUR STORY</div>
+    <div class="rt-q">"Tell me about a time something unexpected happened — what were you doing when it changed?"</div>
+    <div class="rt-model">
+      <strong style="color:#D4883A;">Model:</strong> "I was having a completely normal afternoon — I was just finishing some work when my friend called out of nowhere. While I was trying to understand what was happening, I realised something serious had happened. I didn't even have time to react. Everything was going well until that moment."
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">I was …-ing when…</span>
+      <span class="rt-chip">While I was trying to…</span>
+      <span class="rt-chip">Everything was going well until…</span>
+      <span class="rt-chip">I didn't even have time to…</span>
+    </div>
+  </div>
+
+  <!-- TRAILER REAL TALK — PLACEHOLDER FOR YOUR LINKS -->
+  <div class="rt-box">
+    <div class="rt-label">REAL TALK 03 · TRAILER ANALYSIS 🎬</div>
+    <div class="rt-q">"Watch the trailer. What was happening when the scene changed? Describe it."</div>
+
+    <div class="trailer-section">
+      <div class="trailer-label">Trailer 1</div>
+      <div class="trailer-title">Bridgerton — Season 2 Official Trailer</div>
+      <div class="trailer-desc">Watch and spot the Past Continuous moments — what was happening when everything shifted?</div>
+      <div class="embed-wrap">
+        <iframe src="https://www.youtube.com/embed/aHCgsz2gqPs" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="rt-chips" style="margin-top:14px;">
+      <span class="rt-chip">While they were…</span>
+      <span class="rt-chip">…was happening when…</span>
+      <span class="rt-chip">I didn't see it coming.</span>
+      <span class="rt-chip">That scene hit different.</span>
+    </div>
+    <p style="font-size:13px;color:rgba(255,255,255,0.35);margin-top:12px;font-style:italic;">📌 Send me the trailer links you want here — I'll update the embed right away!</p>
+  </div>
+
+  <div class="rt-box">
+    <div class="rt-label">REAL TALK 04 · 🌶 CHALLENGE</div>
+    <div class="rt-q">"Pick any scene — series or real life. Tell it like a director. I want atmosphere, timing and emotion."</div>
+    <div class="rt-model">
+      Goal: <strong style="color:#D4883A;">2 minutes</strong> without stopping. Use <strong style="color:#D4883A;">at least 4 Past Continuous</strong>, <strong style="color:#D4883A;">when/while</strong>, <strong style="color:#D4883A;">2 narrative chunks</strong> and close with how you felt.
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">The tension was building…</span>
+      <span class="rt-chip">Nobody saw it coming.</span>
+      <span class="rt-chip">That's when I realised…</span>
+      <span class="rt-chip">Everything stopped for a second.</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="card">
+    <div class="card-label">Teacher tracker — tick when used naturally</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;" id="tracker-grid"></div>
+    <div style="margin-top:12px;font-size:14px;font-weight:700;color:rgba(255,255,255,0.35);">Used: <span id="t-count" style="color:#4A8FE8;font-size:20px;font-weight:900;font-family:'Space Mono',monospace;">0</span></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 09 · ROLE PLAY ═══ -->
+<div id="roleplay" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 09</div>
+  <div class="sec-title">Role Play 🎭</div>
+  <p class="sec-lead">Three scenarios — from structured to completely free. Minimum 2 minutes each!</p>
+
+  <div class="rp-card">
+    <div class="rp-head" style="background:rgba(180,60,120,0.2);">
+      <span style="font-size:22px;">🌹</span>
+      <div><div class="rp-title">Scenario 1 · Series gossip</div><div class="rp-level">B1 · STRUCTURED</div></div>
+    </div>
+    <div class="rp-body">
+      <div class="rp-cols">
+        <div class="rp-col"><div class="rp-col-label">STUDENT</div>
+          <p>Choose a scene from Bridgerton or Stranger Things. Describe what was happening before the twist, what interrupted it, and how the characters reacted. Build the atmosphere with Past Continuous.</p>
+        </div>
+        <div class="rp-col"><div class="rp-col-label">TEACHER</div>
+          <p>React with: "No way!" / "What were they doing before that?" / "And while that was happening, what was the other character doing?" Push for more detail.</p>
+        </div>
+      </div>
+      <div class="rp-tags">
+        <span class="tag-b">…was …-ing when…</span>
+        <span class="tag-a">The tension was building.</span>
+        <span class="tag-g">No way! What happened next?</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rp-card">
+    <div class="rp-head" style="background:rgba(74,143,232,0.18);">
+      <span style="font-size:22px;">💌</span>
+      <div><div class="rp-title">Scenario 2 · You ARE the character</div><div class="rp-level">B1 · CREATIVE</div></div>
+    </div>
+    <div class="rp-body">
+      <div class="rp-cols">
+        <div class="rp-col"><div class="rp-col-label">STUDENT</div>
+          <p>Pick a character — Kate Sharma, Joyce Byers, Eleven — and speak in first person. What were you feeling and doing in your most iconic moment? Make it dramatic!</p>
+        </div>
+        <div class="rp-col"><div class="rp-col-label">TEACHER</div>
+          <p>Interview the character. Ask: "What were you thinking when that happened?" / "While you were doing X, what did you notice?" / "What happened right after?"</p>
+        </div>
+      </div>
+      <div class="rp-tags">
+        <span class="tag-b">I was …-ing when suddenly…</span>
+        <span class="tag-a">I could feel something was about to happen.</span>
+        <span class="tag-g">That's when it hit me.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rp-card">
+    <div class="rp-head" style="background:rgba(212,136,58,0.18);">
+      <span style="font-size:22px;">🌶</span>
+      <div><div class="rp-title">Scenario 3 · Your real plot twist</div><div class="rp-level">CHALLENGE · 3 min</div></div>
+    </div>
+    <div class="rp-body">
+      <div class="rp-cols">
+        <div class="rp-col"><div class="rp-col-label">STUDENT</div>
+          <p>Think of the most surprising thing that has ever happened to you — real or exaggerated for drama. Tell it like a scene: set the background, build tension, deliver the twist, describe the aftermath.</p>
+        </div>
+        <div class="rp-col"><div class="rp-col-label">TEACHER</div>
+          <p>Don't let the story die. Push with: "What were you doing right before?" / "While that was happening, what was going through your mind?" / "And then what?"</p>
+        </div>
+      </div>
+      <div class="rp-tags">
+        <span class="tag-a">Everything was going well until…</span>
+        <span class="tag-b">While I was …-ing, I realised…</span>
+        <span class="tag-g">I didn't even have time to react.</span>
+        <span class="tag-a">The next thing I knew…</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:1rem;">
+    <div class="card-label">Role Play Tracker</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;" id="rp-tracker-grid"></div>
+    <div style="margin-top:12px;font-size:14px;font-weight:700;color:rgba(255,255,255,0.35);">Used: <span id="rp-count" style="color:#4A8FE8;font-size:20px;font-weight:900;font-family:'Space Mono',monospace;">0</span></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 10 · MUSIC ═══ -->
+<div id="music" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 10</div>
+  <div class="sec-title">Music 🎵</div>
+  <p class="sec-lead">Clocks is about time moving — urgency, something always happening in the background. That's the feeling of Past Continuous.</p>
+
+  <div class="music-card">
+    <div class="music-art">🕐</div>
+    <div class="music-info">
+      <div class="music-song">Clocks</div>
+      <div class="music-artist">Coldplay · 2002 · A Rush of Blood to the Head</div>
+      <a class="music-link" href="https://www.youtube.com/watch?v=d020hcWA_Wg" target="_blank">▶ Open on YouTube</a>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-label">Why this song for Past Continuous?</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.8;">
+      Clocks captures the feeling of something <em>ongoing</em> — time moving, things happening in the background you can't stop. The piano loop itself feels like an unfinished action. That's exactly the feeling of <strong style="color:#7ABCFF;">Past Continuous</strong>: things in motion, not yet complete, the backdrop of a bigger story.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-label">While listening — think about this</div>
+    <ul style="font-size:14px;color:rgba(255,255,255,0.75);line-height:2.3;padding-left:1.1rem;">
+      <li>What was happening in your life when you first heard this song? (Use Past Continuous!)</li>
+      <li>What images come to mind while it's playing? Describe the scene using <em>was/were + -ing</em>.</li>
+      <li>Think of a Bridgerton or Stranger Things moment that would work with this soundtrack. Why?</li>
+    </ul>
+  </div>
+
+  <div class="card dark">
+    <div class="card-label">After listening — Real Talk</div>
+    <ul style="font-size:14px;color:rgba(255,255,255,0.7);line-height:2.3;padding-left:1.1rem;">
+      <li>If Clocks were playing in the background of a scene from your life, which scene would it be?</li>
+      <li>What were you doing? Who else was there?</li>
+      <li>🌶 Describe that scene — at least 3 Past Continuous structures and 2 Past Simple events.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- ═══ 11 · TRAILERS ═══ -->
+<div id="trailers" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 11</div>
+  <div class="sec-title">Trailers & Conversation 🎬</div>
+  <p class="sec-lead">Watch, spot the grammar, talk about what you saw — and get ready for Block 09. This is where everything from today comes together.</p>
+
+  <!-- GRAMMAR REVIEW BOX -->
+  <div class="card blue" style="margin-bottom:1.5rem;">
+    <div class="card-label">Before you watch — quick grammar check</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.8;margin-bottom:12px;">As you watch each trailer, look for these structures:</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span class="tag-b">was/were + -ing</span>
+      <span class="tag-a">when + Past Simple</span>
+      <span class="tag-g">while + Past Continuous</span>
+      <span class="tag-b">background vs event</span>
+      <span class="tag-a">tension building</span>
+    </div>
+  </div>
+
+  <!-- TRAILER 1 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(180,30,30,0.25);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🕷️</span>
+      <div>
+        <div class="scene-show">TRAILER 1 · MARVEL</div>
+        <div class="scene-title-text">Spider-Man: Brand New Day — Final Trailer (4K)</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/P3uI5sLosKU" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#E07070'">📌 What was Peter doing when his world changed? Describe one moment using Past Continuous.</div>
+        <div class="scene-q" onclick="this.style.color='#E07070'">📌 While he was fighting, what was happening around him? Spot a background action.</div>
+        <div class="scene-q" onclick="this.style.color='#E07070'">🌶 Retell Peter's journey in 4 sentences — use was/were + -ing at least twice.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER 2 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(20,20,80,0.4);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🧙</span>
+      <div>
+        <div class="scene-show">TRAILER 2 · HBO MAX</div>
+        <div class="scene-title-text">Harry Potter e a Pedra Filosofal — Teaser Oficial</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/wYWggSuxwIo" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#7ABCFF'">📌 What was the atmosphere like while the teaser was playing? Describe in 2 sentences.</div>
+        <div class="scene-q" onclick="this.style.color='#7ABCFF'">📌 What were you feeling while you were watching this?</div>
+        <div class="scene-q" onclick="this.style.color='#7ABCFF'">🌶 Compare this to the original films — what was different about the tone and visuals?</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER 3 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(20,80,60,0.35);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🏹</span>
+      <div>
+        <div class="scene-show">TRAILER 3 · LIONSGATE 2026</div>
+        <div class="scene-title-text">The Hunger Games: Sunrise on the Reaping — Official Trailer</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/fS35YSjopjE" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">📌 What was Haymitch doing when his story began? Describe the opening scene.</div>
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">📌 When did the tension shift? What happened in that exact moment?</div>
+        <div class="scene-q" onclick="this.style.color='#5EBF82'">🌶 Retell the trailer like a scene — background, event, reaction. Use when &amp; while.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER 4 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(10,50,100,0.4);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🌊</span>
+      <div>
+        <div class="scene-show">TRAILER 4 · 20TH CENTURY STUDIOS</div>
+        <div class="scene-title-text">Avatar: Fire and Ash — Official Trailer</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/nb_fFj_0rq8" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#4A8FE8'">📌 Describe the opening of the trailer — what was happening when it began?</div>
+        <div class="scene-q" onclick="this.style.color='#4A8FE8'">📌 Pick one shot from Pandora. What was happening in the background while the action unfolded?</div>
+        <div class="scene-q" onclick="this.style.color='#4A8FE8'">🌶 Compare Avatar to Hunger Games — what was different about the atmosphere while you were watching?</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER 5 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(140,80,180,0.22);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🌸</span>
+      <div>
+        <div class="scene-show">TRAILER 5 · CONCEPT 2026</div>
+        <div class="scene-title-text">Rapunzel — Amanda Seyfried, Chris Hemsworth, Anne Hathaway</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/uD8Eu31l2Ic" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">📌 What was Rapunzel doing when her world opened up? Describe that moment.</div>
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">📌 While she was discovering the outside world, what was changing around her?</div>
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">🌶 This is a concept trailer — describe what you were imagining while it was playing.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER 6 -->
+  <div class="scene-card" style="margin-bottom:1.5rem;">
+    <div class="scene-head" style="background:rgba(180,100,20,0.28);border-bottom:1px solid rgba(196,98,42,0.2);">
+      <span class="scene-emoji">🐻</span>
+      <div>
+        <div class="scene-show">TRAILER 6 · CONCEPT 2027 · 🌶 CHALLENGE</div>
+        <div class="scene-title-text">Brave: Live Action — Jennifer Lawrence, Dwayne Johnson, Charlize Theron</div>
+      </div>
+    </div>
+    <div class="scene-body">
+      <div class="embed-wrap" style="margin-bottom:1rem;">
+        <iframe src="https://www.youtube.com/embed/9sxyg3cXcZg" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="scene-qs">
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">📌 Watch once without pausing. Then describe the whole trailer from memory — what was happening?</div>
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">📌 Watch again. What did you miss the first time? What were you not expecting?</div>
+        <div class="scene-q" onclick="this.style.color='#C4A8FF'">🌶 Retell the entire trailer like a story — use was/were + -ing, when, while, and at least 2 slangs from today.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR CONVERSATION -->
+  <div class="divider"></div>
+  <div class="card-label" style="margin-bottom:12px;">🗣️ GRAMMAR CONVERSATION — based on the trailers</div>
+
+  <div class="rt-box blue" style="margin-bottom:1rem;">
+    <div class="rt-label">CONVERSATION 01 · WHAT WAS HAPPENING?</div>
+    <div class="rt-q">"Choose any trailer. Tell me what was happening when the most dramatic moment hit."</div>
+    <div class="rt-model">
+      <strong style="color:#D4883A;">Structure to use:</strong> "In the trailer, [character] was …-ing when suddenly… While they were …-ing, the scene shifted to… At that point, I realised…"
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">…was …-ing when…</span>
+      <span class="rt-chip">While they were…</span>
+      <span class="rt-chip">The tension was building.</span>
+      <span class="rt-chip">Nobody saw it coming.</span>
+    </div>
+  </div>
+
+  <div class="rt-box blue" style="margin-bottom:1rem;">
+    <div class="rt-label">CONVERSATION 02 · COMPARE & CONTRAST</div>
+    <div class="rt-q">"Compare two trailers — what was similar about the atmosphere? What was different?"</div>
+    <div class="rt-model">
+      <strong style="color:#D4883A;">Push yourself:</strong> use past continuous to describe what was happening visually in each, and past simple to describe the key moments that changed things.
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">In both trailers, characters were…</span>
+      <span class="rt-chip">While trailer 1 was building tension…</span>
+      <span class="rt-chip">That scene hit different because…</span>
+    </div>
+  </div>
+
+  <!-- BRIDGE TO BLOCK 09 -->
+  <div class="divider"></div>
+  <div class="card-label" style="margin-bottom:12px;">🌿 BRIDGE TO BLOCK 09 · Present Perfect Continuous</div>
+
+  <div class="card amber" style="margin-bottom:1rem;">
+    <div class="card-label">What's coming next</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.8;margin-bottom:14px;">
+      Block 09 is about <strong style="color:#D4883A;">Present Perfect Continuous</strong> — talking about things that started in the past and are still happening now. Self-care routines, new habits, what you've been watching lately.
+    </p>
+    <div style="background:rgba(212,136,58,0.08);border-left:3px solid #D4883A;border-radius:0 8px 8px 0;padding:10px 14px;margin-bottom:12px;font-size:14px;color:rgba(255,255,255,0.8);line-height:1.7;">
+      <strong style="color:#D4883A;">Block 08 (today):</strong> "She <em>was arguing</em> with him <em>when</em> she got stung." → past background + event<br>
+      <strong style="color:#D4883A;">Block 09 (next):</strong> "I <em>have been watching</em> this show for weeks." → started then, still now
+    </div>
+    <p style="font-size:13px;color:rgba(255,255,255,0.55);font-style:italic;">Notice the difference in feeling — one is about a moment in the past, the other connects the past to right now.</p>
+  </div>
+
+  <div class="rt-box" style="margin-bottom:1rem;">
+    <div class="rt-label">WARM-UP FOR BLOCK 09 — speak now!</div>
+    <div class="rt-q">"What have you been doing lately to take care of yourself?"</div>
+    <div class="rt-model">
+      <strong style="color:#D4883A;">Try to answer:</strong> Don't worry about the grammar yet — just try to express the idea. We'll work on the form in Block 09. The goal here is to feel the meaning before learning the structure.
+    </div>
+    <div class="rt-chips">
+      <span class="rt-chip">I've been trying to…</span>
+      <span class="rt-chip">Lately I've been…</span>
+      <span class="rt-chip">For the past few weeks…</span>
+      <span class="rt-chip">It's been making a difference.</span>
+    </div>
+  </div>
+
+  <div class="card dark">
+    <div class="card-label">Something to notice before Block 09</div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px;">
+      <div style="background:rgba(74,143,232,0.08);border-radius:9px;padding:10px 14px;border-left:3px solid #4A8FE8;">
+        <div style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:3px;">Block 08 — Past background</div>
+        <div style="font-size:14px;color:#7ABCFF;font-weight:600;">"I <u>was binge-watching</u> Bridgerton when I realised it was 3am."</div>
+      </div>
+      <div style="background:rgba(212,136,58,0.08);border-radius:9px;padding:10px 14px;border-left:3px solid #D4883A;">
+        <div style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:3px;">Block 09 — Still happening now</div>
+        <div style="font-size:14px;color:#F0A855;font-weight:600;">"I <u>have been watching</u> Bridgerton for the past two weeks."</div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:rgba(255,255,255,0.4);margin-top:12px;font-style:italic;">Both use -ing. The difference is the tense — and the connection to now. We'll explore this together in Block 09!</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══ 12 · STUDY PLAN ═══ -->
+<div id="studyplan" class="sec">
+<div class="page">
+  <div class="sec-tag">SECTION 12</div>
+  <div class="sec-title">Study Plan 📅</div>
+  <p class="sec-lead">5 days to consolidate Block 08 — at your own pace, no dates. Click each day to open.</p>
+
+  <div class="card blue" style="margin-bottom:1.5rem;">
+    <div class="card-label">Murphy reference · Units 13 & 14</div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.8;">
+      <strong style="color:#7ABCFF;">Unit 13</strong> — Past Continuous: was/were + -ing, when & while, interrupted actions.<br>
+      <strong style="color:#7ABCFF;">Unit 14</strong> — Past Simple × Past Continuous: contrast, stative verbs, common mistakes.<br>
+      Do the book exercises <em>after</em> each day — they consolidate what you practised.
+    </p>
+  </div>
+
+  <!-- DAY 1 -->
+  <div class="sp-day">
+    <div class="sp-head" onclick="toggleDay('d1')">
+      <div class="sp-day-num">DAY 1</div>
+      <div><div class="sp-day-title">Review & Foundation</div><div class="sp-day-sub">Go back to the lesson · Murphy Unit 13</div></div>
+      <span class="sp-chevron" id="ch-d1">+</span>
+    </div>
+    <div class="sp-body" id="d1">
+      <div class="sp-item">
+        <span class="sp-icon">🔁</span>
+        <div class="sp-text"><strong>Reread the Scenes section</strong> — go through the three scenes (Bridgerton, Stranger Things, Your Story). Mentally underline each Past Continuous. Ask yourself: why is each one continuous and not simple?<div class="sp-tip">~10 min</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">✏️</span>
+        <div class="sp-text"><strong>Write 5 sentences</strong> about what you were doing at 5 specific moments yesterday or last week. Use: <em>I was …-ing when… / While I was …-ing, I…</em><div class="sp-tip">Ex: "I was cooking dinner when my phone rang."</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">📖</span>
+        <div class="sp-text"><strong>Murphy Unit 13</strong> — read the explanations and do exercises A and B.<div class="murphy-badge">📘 Murphy · Unit 13</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="sp-day">
+    <div class="sp-head" onclick="toggleDay('d2')">
+      <div class="sp-day-num">DAY 2</div>
+      <div><div class="sp-day-title">When & While Deep Dive</div><div class="sp-day-sub">Connecting both tenses naturally</div></div>
+      <span class="sp-chevron" id="ch-d2">+</span>
+    </div>
+    <div class="sp-body" id="d2">
+      <div class="sp-item">
+        <span class="sp-icon">🎬</span>
+        <div class="sp-text"><strong>Watch a scene</strong> — put on an episode of Bridgerton or Stranger Things. Pause at a dramatic moment and describe out loud what was happening: "She was …-ing when he suddenly…"<div class="sp-tip">Use the scene on screen — not just your memory.</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">✏️</span>
+        <div class="sp-text"><strong>Write 3 mini-stories</strong> — 3-4 sentences each. Any topic: a series scene, a memory, real life. Each must have at least 1 "while …-ing" and 1 "when + Past Simple".<div class="sp-tip">Focus on connecting both tenses — no need to be perfect.</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">📖</span>
+        <div class="sp-text"><strong>Murphy Unit 13</strong> — do exercises C and D.<div class="murphy-badge">📘 Murphy · Unit 13</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="sp-day">
+    <div class="sp-head" onclick="toggleDay('d3')">
+      <div class="sp-day-num">DAY 3</div>
+      <div><div class="sp-day-title">Contrast Practice</div><div class="sp-day-sub">Past Simple × Past Continuous — Murphy Unit 14</div></div>
+      <span class="sp-chevron" id="ch-d3">+</span>
+    </div>
+    <div class="sp-body" id="d3">
+      <div class="sp-item">
+        <span class="sp-icon">🧠</span>
+        <div class="sp-text"><strong>Self-test</strong> — without looking at your notes, write your own rule in English: when do you use Past Continuous vs Past Simple? Include 2 examples you create yourself.<div class="sp-tip">If you get stuck, reread the Grammar section first.</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">🎧</span>
+        <div class="sp-text"><strong>Listen to Clocks</strong> — listen twice. On the second listen, describe out loud what you imagine happening while the music plays. Use Past Continuous!<div class="sp-tip">"The clock was ticking. Someone was running through empty streets…"</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">📖</span>
+        <div class="sp-text"><strong>Murphy Unit 14</strong> — read and do exercises A and B.<div class="murphy-badge">📘 Murphy · Unit 14</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="sp-day">
+    <div class="sp-head" onclick="toggleDay('d4')">
+      <div class="sp-day-num">DAY 4</div>
+      <div><div class="sp-day-title">Speak & Tell</div><div class="sp-day-sub">Oral practice — storytelling with the chunks</div></div>
+      <span class="sp-chevron" id="ch-d4">+</span>
+    </div>
+    <div class="sp-body" id="d4">
+      <div class="sp-item">
+        <span class="sp-icon">🗣️</span>
+        <div class="sp-text"><strong>Record yourself</strong> — record a 90-second audio describing a scene from a series or an unexpected moment from your life. Don't edit, don't redo — just speak and keep going. Fluency over perfection.<div class="sp-tip">Use: "I was …-ing when… / While they were…, suddenly… / That's when it hit me."</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">💬</span>
+        <div class="sp-text"><strong>Chunks review</strong> — go back to the Chunks section and choose 3 you haven't used naturally yet. Write one sentence with each — about Bridgerton, Stranger Things or your own life.<div class="sp-tip">Write them by hand — it helps your brain retain them.</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">📖</span>
+        <div class="sp-text"><strong>Murphy Unit 14</strong> — do exercises C and D.<div class="murphy-badge">📘 Murphy · Unit 14</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="sp-day">
+    <div class="sp-head" onclick="toggleDay('d5')">
+      <div class="sp-day-num">DAY 5</div>
+      <div><div class="sp-day-title">Free Practice & Review</div><div class="sp-day-sub">Consolidate everything — ready for the next class</div></div>
+      <span class="sp-chevron" id="ch-d5">+</span>
+    </div>
+    <div class="sp-body" id="d5">
+      <div class="sp-item">
+        <span class="sp-icon">📝</span>
+        <div class="sp-text"><strong>Write your scene</strong> — create an original scene of 6-8 sentences. Series, real life, memory — your choice. Use Past Continuous at least 4 times, when/while at least twice, and at least 1 chunk from the lesson.<div class="sp-tip">This is your version of a Bridgerton moment — make it dramatic!</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">✅</span>
+        <div class="sp-text"><strong>Self-check</strong> — reread what you wrote and ask: is each Past Continuous describing a background or ongoing action? Is each Past Simple a complete, sudden event? Correct if needed.<div class="sp-tip">Don't aim for perfect — aim for aware.</div></div>
+      </div>
+      <div class="sp-item">
+        <span class="sp-icon">🎯</span>
+        <div class="sp-text"><strong>Can-do check</strong> — can you narrate a story with background and action? Test it out loud: tell something that was happening when something unexpected occurred. If it flows naturally, you're ready for Block 09!<div class="sp-tip">Next: Present Perfect Continuous — Self-care Routines 🌿</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card amber" style="margin-top:1.5rem;">
+    <div class="card-label">Your can-do for this block</div>
+    <p style="font-size:15px;color:rgba(255,255,255,0.85);font-style:italic;line-height:1.75;">
+      "I can narrate stories with background and action — I can set the scene and deliver the twist using <strong style="color:#D4883A;">when</strong> and <strong style="color:#D4883A;">while</strong> naturally."
+    </p>
+  </div>
+</div>
+</div>
+
+<!-- ═══ SCRIPTS ═══ -->
+<script>
+// ── SHOW/HIDE ──
+function show(id, btn) {
+  document.querySelectorAll('.sec').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nb').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── TIMESTAMP ──
+(function() {
+  let s = 0, m = 0, h = 0;
+  const el = document.getElementById('ts-display');
+  setInterval(() => {
+    s++; if (s >= 60) { s = 0; m++; } if (m >= 60) { m = 0; h++; }
+    const p = n => String(n).padStart(2,'0');
+    el.textContent = `⏸ ${p(h)}:${p(m)}:${p(s)}`;
+  }, 1000);
+})();
+
+// ── STUDY PLAN TOGGLE ──
+function toggleDay(id) {
+  const body = document.getElementById(id);
+  const ch = document.getElementById('ch-'+id);
+  body.classList.toggle('open');
+  ch.classList.toggle('open');
+  ch.textContent = body.classList.contains('open') ? '×' : '+';
+}
+
+// ── VOCAB ──
+const vocabData = [
+  { word: 'to get hooked', level: 'B1', pt: 'ficar viciado / ser fisgado', ex: '"I got hooked on Bridgerton in the first episode."' },
+  { word: 'plot twist', level: 'B1', pt: 'reviravolta / virada na história', ex: '"That plot twist completely changed everything I thought about the show."' },
+  { word: 'tension', level: 'B1', pt: 'tensão', ex: '"The tension between them was building for weeks."' },
+  { word: 'to freeze', level: 'B1', pt: 'congelar / parar de repente', ex: '"When he saw her, he froze. He couldn\'t move."' },
+  { word: 'to shift', level: 'B1', pt: 'mudar / virar', ex: '"Something shifted inside him — he wasn\'t the same after that."' },
+  { word: 'to flicker', level: 'B1', pt: 'piscar (luzes)', ex: '"The lights were flickering when she heard the noise."' },
+  { word: 'the aftermath', level: 'B1', pt: 'as consequências / o que veio depois', ex: '"The aftermath of that scene was even more intense than the moment itself."' },
+  { word: 'to expect', level: 'A2/B1', pt: 'esperar / prever', ex: '"I wasn\'t expecting that at all."' },
+  { word: 'on the edge of your seat', level: 'B1', pt: 'na beira da cadeira (ansioso, em suspense)', ex: '"I was on the edge of my seat the entire time."' },
+  { word: 'binge-watch', level: 'B1', pt: 'maratonar uma série', ex: '"I was binge-watching Stranger Things when my friend called."' },
+  { word: 'to shadow someone', level: 'B1', pt: 'seguir / ficar perto de alguém', ex: '"While he was shadowing her, she noticed something was different."' },
+  { word: 'atmosphere', level: 'B1', pt: 'atmosfera / clima', ex: '"The atmosphere in that scene was so intense — you could feel the tension."' },
+];
+(function() {
+  const g = document.getElementById('vocab-grid');
+  vocabData.forEach(v => {
+    const d = document.createElement('div');
+    d.className = 'vocab-card';
+    d.innerHTML = `
+      <div class="vc-word">${v.word}</div>
+      <div class="vc-level">${v.level}</div>
+      <div class="vc-back">
+        <div class="vc-translation">🇧🇷 ${v.pt}</div>
+        <div class="vc-example">${v.ex}</div>
+      </div>`;
+    d.onclick = () => d.classList.toggle('flipped');
+    g.appendChild(d);
+  });
+})();
+
+// ── CHUNKS ──
+const chunksData = {
+  scene: [
+    { en: '…was …-ing when…', pt: '…estava … quando…', badge: 'core', badgeClass: 'cb-bg' },
+    { en: 'While they were…, suddenly…', pt: 'Enquanto eles estavam…, de repente…', badge: 'core', badgeClass: 'cb-bg' },
+    { en: 'At that point, everything changed.', pt: 'Naquele momento, tudo mudou.', badge: 'narrative', badgeClass: 'cb-ev' },
+    { en: 'The tension was building.', pt: 'A tensão estava aumentando.', badge: 'atmosphere', badgeClass: 'cb-bg' },
+    { en: 'Nobody saw it coming.', pt: 'Ninguém viu isso vindo.', badge: 'drama', badgeClass: 'cb-dr' },
+  ],
+  twist: [
+    { en: "I wasn't expecting that at all.", pt: 'Eu não estava esperando isso de jeito nenhum.', badge: 'reaction', badgeClass: 'cb-ev' },
+    { en: "That's when I realised…", pt: 'Foi aí que eu percebi…', badge: 'insight', badgeClass: 'cb-bg' },
+    { en: 'It hit me out of nowhere.', pt: 'Me pegou do nada.', badge: 'B1', badgeClass: 'cb-dr' },
+    { en: 'It was one of those moments where…', pt: 'Foi um daqueles momentos em que…', badge: 'B1', badgeClass: 'cb-dr' },
+    { en: "Everything stopped for a second.", pt: 'Tudo parou por um segundo.', badge: 'drama', badgeClass: 'cb-ev' },
+  ],
+  react: [
+    { en: 'No way! What happened next?', pt: 'Não acredito! E depois?', badge: 'react', badgeClass: 'cb-re' },
+    { en: 'I love that scene!', pt: 'Eu amo essa cena!', badge: 'react', badgeClass: 'cb-re' },
+    { en: "Oh, I wasn't expecting that either!", pt: 'Eu também não esperava aquilo!', badge: 'react', badgeClass: 'cb-re' },
+    { en: 'That must have been so intense.', pt: 'Deve ter sido muito intenso.', badge: 'empathy', badgeClass: 'cb-re' },
+    { en: 'Tell me everything — from the beginning.', pt: 'Me conta tudo — do começo.', badge: 'gossip', badgeClass: 'cb-dr' },
+  ],
+};
+function buildChunks(data, containerId) {
+  const c = document.getElementById(containerId);
+  data.forEach((ch, i) => {
+    const d = document.createElement('div');
+    d.className = 'chunk-row';
+    d.innerHTML = `
+      <div class="chunk-left">
+        <div class="chunk-en">${ch.en}</div>
+        <button class="chunk-pt-toggle" onclick="toggleChunkPt(this)">🇧🇷 translation</button>
+        <div class="chunk-pt-text">${ch.pt}</div>
+      </div>
+      <span class="chunk-badge ${ch.badgeClass}">${ch.badge}</span>`;
+    c.appendChild(d);
+  });
+}
+buildChunks(chunksData.scene, 'chunks-scene');
+buildChunks(chunksData.twist, 'chunks-twist');
+buildChunks(chunksData.react, 'chunks-react');
+function toggleChunkPt(btn) {
+  const t = btn.nextElementSibling;
+  t.classList.toggle('show');
+  btn.textContent = t.classList.contains('show') ? '🇧🇷 hide' : '🇧🇷 translation';
+}
+
+// ── SLANGS ──
+const slangData = [
+  { word: 'I didn\'t see it coming.', level: 'B1', color: '#4A8FE8', borderColor: 'rgba(74,143,232,0.35)', bg: 'rgba(74,143,232,0.08)', ex: '"That plot twist was insane — I honestly didn\'t see it coming."', pt: 'Eu não esperava por isso. / Não vi vindo.' },
+  { word: 'That scene hit different.', level: 'B1', color: '#D4883A', borderColor: 'rgba(212,136,58,0.35)', bg: 'rgba(212,136,58,0.08)', ex: '"Watching it a second time, that scene hit different — I noticed so much more."', pt: 'Essa cena teve um impacto diferente / tocou de um jeito especial.' },
+  { word: 'I was on the edge of my seat.', level: 'B1', color: '#9B7FD4', borderColor: 'rgba(107,91,138,0.4)', bg: 'rgba(107,91,138,0.08)', ex: '"I was on the edge of my seat the entire final episode."', pt: 'Eu estava na beira da cadeira / em suspense total.' },
+  { word: 'It gave me chills.', level: 'B1', color: '#4A8FE8', borderColor: 'rgba(74,143,232,0.35)', bg: 'rgba(74,143,232,0.08)', ex: '"When the music started playing in that scene, it gave me chills."', pt: 'Me deu arrepios. / Me arrepiou.' },
+  { word: 'I was lowkey obsessed.', level: 'B1', color: '#D4883A', borderColor: 'rgba(212,136,58,0.35)', bg: 'rgba(212,136,58,0.08)', ex: '"After episode 3, I was lowkey obsessed with Anthony\'s storyline."', pt: 'Eu estava discretamente obcecada. / Fiquei viciada sem querer admitir.' },
+  { word: 'I was binge-watching.', level: 'B1', color: '#5EBF82', borderColor: 'rgba(94,191,130,0.35)', bg: 'rgba(94,191,130,0.07)', ex: '"I was binge-watching the show when I realised it was already 3am."', pt: 'Eu estava maratonando a série.' },
+  { word: 'That was a plot twist.', level: 'A2/B1', color: '#9B7FD4', borderColor: 'rgba(107,91,138,0.4)', bg: 'rgba(107,91,138,0.08)', ex: '"Nobody was expecting that — it was the biggest plot twist of the season."', pt: 'Isso foi uma reviravolta / uma virada na história.' },
+  { word: 'I was hooked from the start.', level: 'B1', color: '#5EBF82', borderColor: 'rgba(94,191,130,0.35)', bg: 'rgba(94,191,130,0.07)', ex: '"I was hooked from the very first scene — I couldn\'t stop watching."', pt: 'Fui fisgada desde o início / fiquei viciada desde o começo.' },
+];
+(function() {
+  const g = document.getElementById('slang-grid');
+  slangData.forEach(s => {
+    const d = document.createElement('div');
+    d.className = 'slang-card';
+    d.style.background = s.bg;
+    d.style.borderColor = s.borderColor;
+    d.innerHTML = `
+      <div class="slang-word" style="color:${s.color};">${s.word}</div>
+      <div class="slang-level" style="color:${s.color};">${s.level}</div>
+      <div class="slang-ex" style="border-color:${s.borderColor};">${s.ex}</div>
+      <button class="slang-tr-btn" style="color:${s.color};" onclick="toggleSlangTr(this)">🇧🇷 translation</button>
+      <div class="slang-tr-text">${s.pt}</div>`;
+    g.appendChild(d);
+  });
+})();
+function toggleSlangTr(btn) {
+  const t = btn.nextElementSibling;
+  t.classList.toggle('show');
+  btn.textContent = t.classList.contains('show') ? '🇧🇷 hide' : '🇧🇷 translation';
+}
+
+// ── MC ──
+const mcData = [
+  { q: "I ___ to music when she suddenly called me.", opts: ["listened","was listening","am listening","listen"], c: 1, fb: "Past Continuous — background action in progress when the call interrupted." },
+  { q: "While they ___ in the garden, it started to rain.", opts: ["walked","were walking","are walking","walk"], c: 1, fb: "Past Continuous after 'while' — ongoing background action." },
+  { q: "He ___ his keys when he finally found them in his pocket.", opts: ["was looking for","looked for","is looking for","looks for"], c: 0, fb: "Past Continuous — he was searching (background) before the sudden discovery." },
+  { q: "When the bee ___ Kate, Anthony realised the truth.", opts: ["was stinging","stings","stung","had stung"], c: 2, fb: "Past Simple — a quick, complete event. The sudden interruption = Past Simple." },
+  { q: "Joyce ___ at the wall when the lights started flickering.", opts: ["was staring","stared","stares","had stared"], c: 0, fb: "Past Continuous — she was staring (ongoing) when the lights started (new event)." },
+  { q: "While I ___ for the bus, I ran into an old friend.", opts: ["wait","was waiting","waited","am waiting"], c: 1, fb: "Past Continuous after 'while' — the wait was the background to the unexpected encounter." },
+  { q: "They ___ dinner when the power suddenly went out.", opts: ["were having","had","have","are having"], c: 0, fb: "Past Continuous — dinner was in progress when the power cut (sudden event)." },
+  { q: "She ___ him for the first time at the carnival.", opts: ["was meeting","meets","met","was met"], c: 2, fb: "Past Simple — meeting someone is a specific, completed event, not a background action." },
+];
+let mcScore = 0;
+(function() {
+  const c = document.getElementById('mc-container');
+  document.getElementById('total').textContent = mcData.length;
+  mcData.forEach((q, qi) => {
+    const d = document.createElement('div'); d.className = 'mc-block card';
+    d.innerHTML = `<div class="mc-q"><span class="q-num">${qi+1}</span>${q.q}</div>
+      <div class="opts">${q.opts.map((o,oi)=>`<button class="opt" onclick="answerMC(${qi},${oi},this)">${o}</button>`).join('')}</div>
+      <div class="mc-fb" id="fb-${qi}"></div>`;
+    c.appendChild(d);
+  });
+})();
+function answerMC(qi, oi, btn) {
+  const block = btn.closest('.mc-block');
+  block.querySelectorAll('.opt').forEach(b => b.disabled = true);
+  const fb = document.getElementById(`fb-${qi}`);
+  if (oi === mcData[qi].c) {
+    btn.classList.add('correct'); fb.className = 'mc-fb show ok';
+    fb.textContent = '✓ ' + mcData[qi].fb; mcScore++;
+    document.getElementById('score').textContent = mcScore;
+  } else {
+    btn.classList.add('wrong');
+    block.querySelectorAll('.opt')[mcData[qi].c].classList.add('correct');
+    fb.className = 'mc-fb show no'; fb.textContent = '✗ ' + mcData[qi].fb;
+  }
+}
+
+// ── FILL ──
+const fillData = [
+  { text: "Anthony and Kate ___ (argue) when she suddenly ___ (collapse).", a1: "were arguing", a2: "collapsed" },
+  { text: "Joyce ___ (sit) alone when the lights ___ (start) to flicker.", a1: "was sitting", a2: "started" },
+  { text: "While I ___ (walk) home, it ___ (begin) to rain.", a1: "was walking", a2: "began" },
+  { text: "She ___ (read) her book when her phone ___ (ring).", a1: "was reading", a2: "rang" },
+  { text: "They ___ (dance) when the music suddenly ___ (stop).", a1: "were dancing", a2: "stopped" },
+];
+(function() {
+  const c = document.getElementById('fill-container');
+  fillData.forEach((f, i) => {
+    let count = 0;
+    let html = f.text.replace(/_+\s*\([^)]+\)/g, m => {
+      const hint = m.match(/\(([^)]+)\)/)[1];
+      const ans = count === 0 ? f.a1 : f.a2;
+      const id = `fi-${i}-${count}`; count++;
+      return `<input class="fi" id="${id}" data-ans="${ans}" placeholder="(${hint})" style="width:${Math.max(110, ans.length*9)}px">`;
+    });
+    const p = document.createElement('p'); p.className = 'fill-sentence';
+    p.innerHTML = `<span style="font-weight:700;color:rgba(255,255,255,0.25);margin-right:8px;font-family:'Space Mono',monospace;">${i+1}.</span>${html}`;
+    c.appendChild(p);
+  });
+})();
+function checkFill() {
+  let ok = 0, total = 0;
+  document.querySelectorAll('.fi').forEach(inp => {
+    total++;
+    inp.classList.remove('ok','no');
+    if (inp.value.trim().toLowerCase() === inp.dataset.ans.toLowerCase()) { inp.classList.add('ok'); ok++; }
+    else inp.classList.add('no');
+  });
+  const r = document.getElementById('fill-result');
+  r.textContent = `${ok}/${total} correct ${ok===total?'🎉 Perfect!':'— check the red ones'}`;
+  r.style.color = ok===total ? '#5EBF82' : '#E07070';
+}
+function resetFill() {
+  document.querySelectorAll('.fi').forEach(inp => { inp.value=''; inp.classList.remove('ok','no'); });
+  document.getElementById('fill-result').textContent = '';
+}
+
+// ── WORD ORDER ──
+const woData = [
+  { words: ['arguing','when','she','were','got','stung','they'], answer: 'they were arguing when she got stung', pt: 'Eles estavam brigando quando ela foi picada.' },
+  { words: ['home','walking','was','something','happened','while','I'], answer: 'while I was walking home something happened', pt: 'Enquanto eu estava caminhando para casa, algo aconteceu.' },
+  { words: ['music','the','stopped','were','they','when','dancing'], answer: 'they were dancing when the music stopped', pt: 'Eles estavam dançando quando a música parou.' },
+  { words: ['trying','while','calm','lights','was','she','stay','flickered','the','to'], answer: 'while she was trying to stay calm the lights flickered', pt: 'Enquanto ela tentava ficar calma, as luzes piscaram.' },
+];
+const woState = {};
+(function() {
+  const c = document.getElementById('wo-container');
+  woData.forEach((s, i) => {
+    woState[i] = { placed: [] };
+    const shuffled = [...s.words].map((w,j)=>({w,j})).sort(()=>Math.random()-0.5);
+    const div = document.createElement('div'); div.className = 'wo-block card';
+    div.innerHTML = `
+      <div class="wo-hint">🇧🇷 ${s.pt}</div>
+      <div class="tiles" id="pool-${i}">${shuffled.map(({w,j})=>`<div class="tile" id="t-${i}-${j}" onclick="placeWO(${i},${j},'${w}',this)">${w}</div>`).join('')}</div>
+      <div class="answer-zone" id="zone-${i}"></div>
+      <div class="wo-fb" id="wo-fb-${i}"></div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <button class="btn btn-blue" onclick="checkWO(${i},'${s.answer}')">Check</button>
+        <button class="btn btn-ghost" onclick="resetWO(${i})">Reset</button>
+      </div>`;
+    c.appendChild(div);
+  });
+})();
+function placeWO(i,j,word,el){
+  el.classList.add('used'); woState[i].placed.push({word,j});
+  const zone=document.getElementById(`zone-${i}`);
+  const p=document.createElement('div'); p.className='placed'; p.textContent=word;
+  p.onclick=()=>removeWO(i,j,p); zone.appendChild(p);
+}
+function removeWO(i,j,el){
+  document.getElementById(`t-${i}-${j}`).classList.remove('used');
+  woState[i].placed=woState[i].placed.filter(p=>p.j!==j); el.remove();
+}
+function checkWO(i,answer){
+  const user=woState[i].placed.map(p=>p.word).join(' ').toLowerCase().trim();
+  const fb=document.getElementById(`wo-fb-${i}`);
+  const ok=user===answer.toLowerCase().trim();
+  fb.className='wo-fb show '+(ok?'ok':'no');
+  fb.textContent=ok?`✓ "${answer}"`:'✗ Try again — check the order!';
+}
+function resetWO(i){
+  woState[i].placed=[];
+  document.querySelectorAll(`#pool-${i} .tile`).forEach(t=>t.classList.remove('used'));
+  document.getElementById(`zone-${i}`).innerHTML='';
+  document.getElementById(`wo-fb-${i}`).className='wo-fb';
+}
+
+// ── TRACKERS ──
+const trackerItems = ['was/were + -ing ✦','when + PS ✦','while + PC ✦','background set ✦','…was …-ing when… ✦','While they were… ✦','At that point… ✦',"I wasn't expecting… ✦","That's when it hit me ✦",'I was literally… ✦','slang used ✦','2+ min fluent ✦'];
+(function(){
+  const g=document.getElementById('tracker-grid');
+  trackerItems.forEach(item=>{
+    const b=document.createElement('button'); b.className='tracker-btn'; b.textContent=item;
+    b.onclick=()=>{ b.classList.toggle('on'); document.getElementById('t-count').textContent=document.querySelectorAll('#tracker-grid .tracker-btn.on').length; };
+    g.appendChild(b);
+  });
+})();
+const rpItems = ['PC background ✦','PS event ✦','when/while ✦','chunk used ✦','drama/tension ✦','slang used ✦','reaction ✦','follow-up question ✦','scene retold ✦','2+ min fluent ✦'];
+(function(){
+  const g=document.getElementById('rp-tracker-grid');
+  rpItems.forEach(item=>{
+    const b=document.createElement('button'); b.className='tracker-btn'; b.textContent=item;
+    b.onclick=()=>{ b.classList.toggle('on'); document.getElementById('rp-count').textContent=document.querySelectorAll('#rp-tracker-grid .tracker-btn.on').length; };
+    g.appendChild(b);
+  });
+})();
+</script>
+</body>
+</html>
